@@ -43,7 +43,6 @@ paths:
                   type: string
                   enum:
                   - facebook
-                  - facebook_email
       responses:
         '200':
           description: Task accepted by deployments using the legacy success status
@@ -155,11 +154,6 @@ components:
 x-product-limits:
   facebook:
     product_id: 10
-    min_items: 1
-    max_items: 10000000
-    min_billable_numbers: 500
-  facebook_email:
-    product_id: 22
     min_items: 1
     max_items: 10000000
     min_billable_numbers: 500
